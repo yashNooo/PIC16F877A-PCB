@@ -24,6 +24,11 @@ This project focuses on designing a custom development board around the PIC16F87
 * `Production/PickAndPlace_PCB1_2026-11-07.csv` — Component placement coordinates
 * `images/` — PCB Imaged
 
+## BOM
+
+<img width="1345" height="408" alt="image" src="https://github.com/user-attachments/assets/6b2d69e3-9a0a-47a3-8259-4836f24252e7" />
+
+
 ## PCB Manufacturing
 
 The repository includes the manufacturing files required for PCB fabrication:
