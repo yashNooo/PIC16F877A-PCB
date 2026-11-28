@@ -16,17 +16,13 @@ This project focuses on designing a custom development board around the PIC16F87
 
 ## Project Files
 
- `Gerber_PCB1.zip`  PCB manufacturing files 
- 
- `BOM_Board1_PCB1.csv`  Bill of Materials 
- 
- `PickAndPlace_PCB1.csv`  Component placement coordinates 
- 
- `PIC16F877A_DEV_BOARD.epru`  EasyEDA project/design file 
- 
- `project2.json`  Project data 
- 
- `IMAGE/`  PCB design images 
+* `PCB/PIC16F877A_DEV_BOARD.epru` — EasyEDA project file
+* `PCB/project2.json` — Project data
+* `PCB/export_project_20261129_001045.xls` — Exported project data
+* `Production/Gerber_PCB1_2026-11-07.zip` — Gerber files
+* `Production/bom.xlc` — Bill of Materials
+* `Production/PickAndPlace_PCB1_2026-11-07.csv` — Component placement coordinates
+* `images/` — PCB Imaged
 
 ## PCB Manufacturing
 
